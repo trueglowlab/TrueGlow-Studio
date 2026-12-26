@@ -1,10 +1,10 @@
-![TrueGlow Studio 1.3 베타 | 같은 사진의 원본과 밀키 화이트 아이보리 보정 결과](./trueglow-13.jpg)
+![TrueGlow Studio 1.3 베타 | 같은 사진의 원본과 블러시 아이보리 보정 결과](./trueglow-13.jpg)
 
 <div align="center">
 
 **[⬇ Windows 체험판 다운로드](https://github.com/trueglowlab/TrueGlow-Studio/releases)**　 ·　[사용법](#start)　 ·　[사용 후기 남기기](https://github.com/trueglowlab/TrueGlow-Studio/issues/new?title=%5B후기%5D%20&body=카메라%20또는%20웹캠%20모델%0A%0A가장%20마음에%20든%20스타일%0A%0A아쉬웠던%20점%20한%20가지%0A%0A)　 ·　[오류 신고](https://github.com/trueglowlab/TrueGlow-Studio/issues/new?title=%5B오류%5D%20&body=Windows%20및%20OBS%20버전%0A%0A문제가%20생긴%20순서%0A%0A기대한%20결과와%20실제%20결과%0A%0A)
 
-<sub>AI로 생성한 모델 사진 한 장에 TrueGlow Studio 1.3의 밀키 화이트 아이보리 기본값을 적용했습니다.</sub>
+<sub>AI로 생성한 모델 사진 한 장에 TrueGlow Studio 1.3의 블러시 아이보리를 적용했습니다.<br>홍조 완화 0% · 입술 살몬 22% · 색감 강도 100% · 입체감 유지 80% · 전체 밝기 +2 · 중간톤 +1</sub>
 </div>
 
 ## 내 방송 화면에 어울리는 색감 찾기
